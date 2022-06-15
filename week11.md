@@ -12,3 +12,5 @@
 
 `ubuntu config --default-user username`
 
+參考資料:https://kknews.cc/zh-tw/code/94bnk9l.html
+
